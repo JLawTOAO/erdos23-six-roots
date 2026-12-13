@@ -1,0 +1,26 @@
+{
+  "proofArchive": "six-roots-proof-v1.0.0.zip",
+  "sha256": "af5ed9e8d8bb20449ce8f74991b6320b06f18679650952288e4594a9a65fad32",
+  "toolchain": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "startUTC": "2026-12-13T09:20:47Z",
+  "compiledUTC": "2026-12-13T10:34:24Z",
+  "finishedUTC": "2026-12-13T11:45:10Z",
+  "wallSeconds": 8663,
+  "maxRSSKiB": 6702780,
+  "exitCode": 0,
+  "theorem": "SixRoots.universal_six",
+  "specification": "SpecClosure.universal",
+  "statementGuard": true,
+  "incompatibleTypeRejected": true,
+  "replayedLocalNames": 4403,
+  "replayedModules": 101,
+  "transitiveNames": 14860,
+  "allowedAndObserved": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sourceModules": 103,
+  "namedAudits": 521,
+  "orderNine": 1897
+}

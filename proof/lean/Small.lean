@@ -1,0 +1,21 @@
+-- Jeremy Lawrence, December 2026. Developed with OpenAI Codex.
+import Lean
+import Mathlib.Combinatorics.SimpleGraph.Bipartite
+import Mathlib.Combinatorics.SimpleGraph.Clique
+import Mathlib.Data.Fin.Tuple.Embedding
+import Mathlib.Data.Fintype.Perm
+import Mathlib.Data.Fintype.Powerset
+import Mathlib.Data.Fintype.Sort
+import Mathlib.Data.Nat.Bitwise
+import Mathlib.Data.Nat.Choose.Sum
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Tactic.Choose
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.SimpRw
+import Mathlib.Tactic.SplitIfs
+import Mathlib.Tactic.ByContra

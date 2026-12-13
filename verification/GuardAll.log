@@ -1,0 +1,21 @@
+OMA guard: ok
+SixRoots.universal_six (G : SimpleGraph (Fin 25)) (tf : G.CliqueFree 3) : SixRoots.Has G 6
+'SixRoots.universal_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U9.Local.cov9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U9.gram_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U9.vectorsOK' depends on axioms: [propext, Quot.sound]
+'U9.Eval.gramScore_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U9.Eval.balance3_eq' depends on axioms: [propext]
+'U9.Eval.balance5_eq' depends on axioms: [propext]
+'U9.Eval.sw3OK' depends on axioms: [propext, Quot.sound]
+'U9.Eval.sw5OK' depends on axioms: [propext, Quot.sound]
+'U9.Eval.square_lift3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U9.Eval.square_lift5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U9.Eval.score3_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U9.Eval.score5_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U9.Eval.localCheck_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U9.Eval.contradiction9' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m2.492s
+user	0m1.598s
+sys	0m0.870s

@@ -1,0 +1,30 @@
+Six references for the 25-vertex case of Erdős Problem 23
+Research and authorship by Jeremy Lawrence (@JLawTOAO), 2026
+Developed with the assistance of OpenAI Codex.
+
+This distribution includes modifications of material from
+Left to Solve (https://lefttosolve.com)
+Copyright 2026 Guillaume Baud and the Left to Solve contributors.
+
+The source project is https://github.com/lefttosolve2/open-math-agents.
+Credit for the original proofs belongs to the following GitHub accounts.
+
+  @lastguru-net   Pull request #271492, six-reference rules and the
+                  eight-vertex certificate framework.
+  @wcwishson      Pull request #269742, seven-reference rules and the
+                  nine-vertex certificate framework.
+  @JLawTOAO       Pull request #201354, the high-degree construction.
+
+The original Left to Solve contributors also supplied the statement
+guard and structural lint tools. The formal problem statement is credited
+to The Formal Conjectures Authors, copyright 2026.
+
+The check uses Lean 4 and Mathlib. The additional replay driver draws on
+LeanChecker.lean and Lean/Replay.lean, from Lean 4.
+Copyright (c) 2023 Kim Morrison. All rights reserved.
+Authors of LeanChecker.lean: Kim Morrison, Sebastian Ullrich
+Author of Lean/Replay.lean: Kim Morrison
+
+See LICENSE for the Apache License, Version 2.0, and ATTRIBUTION.md for the
+source revisions, mathematical contributions and scope of the adaptations.
+These notices imply no endorsement by any of the credited parties.

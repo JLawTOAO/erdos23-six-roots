@@ -1,0 +1,45 @@
+comparison intervals 128 cover indices 0 through 1896 exactly once
+whole9.json 66858e05918488e44cd56e6ef1cc886fb309a74b2c031ae376ab9b74e9bcf95d
+order 1 independent extensions 1 classes 1
+order 2 independent extensions 2 classes 2
+order 3 independent extensions 7 classes 3
+order 4 independent extensions 19 classes 7
+order 5 independent extensions 71 classes 14
+order 6 independent extensions 235 classes 38
+order 7 independent extensions 984 classes 107
+order 8 independent extensions 4283 classes 410
+order 9 independent extensions 24149 classes 1897
+root order 3 total autos 10
+root order 5 total autos 216
+root order 7 total autos 7559
+root order 3 subsets 84 labeled triangle-free presentations 7
+root order 5 subsets 126 labeled triangle-free presentations 388
+root order 3 flags checked under all root/exterior symmetries 12288
+root order 5 flags checked under all root/exterior symmetries 28672
+correct rejection negative weight
+correct rejection erasable only on root-exterior toggles
+correct rejection erasable only at omitted vertex
+correct rejection out-of-range coordinate
+correct rejection missing signed histogram entries
+correct rejection noninteger degree
+correct rejection bad square normalization
+packed vectors 1285 same-type unordered products 57732
+correct rejection of three corrupted vectors
+unpacked rules by tag [(-3, 165), (-2, 192), (-1, 37), (0, 112)]
+transfer [('graphs', 642), ('local pair row tests', 464508), ('positive charges', 30), ('row tests', 3036)]
+order-nine automorphisms 471960 largest 362880
+labeled seven-to-nine extensions 265092 direct subsets 68292 root embeddings 1775160
+square vectors 104 active blocks 16
+ordered flag pairs 3 400 including identical and overlapping choices
+square order 3 flags 3186960 range -818764871843620365198796800 3847305060321531235683379200
+ordered flag pairs 5 36 including identical and overlapping choices
+square order 5 flags 1418496 range -975275032407136942611110400 4322048497126595062007040000
+reconstructed orbit 7e0acd9e063da02cc72d169c9fa9f55b0a1bc636b3ce305dfa292d4358c90996
+all packed keys 28672 nonempty 405 rows [(0, 286), (1, 420)] largest width 31
+nonempty key checks under all 5-root automorphisms 5432 including both generator inverses
+correct rejection of damaged internal loss and adjusted attachment
+ordered 5+1+1 choices 2868264 row occurrences 946678
+cut and moment comparisons agree 1897
+scores 1897 maximum -38011242656052426746880 index 48 minimum -1088348867886362718273219072 index 198
+whole9scores.json 3fe50a90ffc1ee8de4151afc43d5883287ef87830311ae54c970b5989b57757b
+PASS. All 1897 scores match exactly and are strictly negative.

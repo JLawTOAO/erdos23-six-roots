@@ -1,0 +1,3042 @@
+{
+  "modules": 103,
+  "distinctNamed": 521,
+  "graphComparisons": 1897,
+  "statementGuard": true,
+  "theorem": "SixRoots.universal_six",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "checks": {
+    "Small": {
+      "source": "f3dfeaada2c1002e0c815c776a79d4ea566187b2c237e35d78ecec435f3e3f09",
+      "axioms": {},
+      "seconds": 8.345,
+      "warnings": 0
+    },
+    "RootsBase": {
+      "source": "e55188306a9bf81eb4ce14d5d49ad86dd900a205922947905e7141006d7c9456",
+      "axioms": {
+        "SixDense.ccover6": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 8.795,
+      "warnings": 0
+    },
+    "RootsScore": {
+      "source": "52d3fc15b7d2780de5f4d33402eda96364e48fb38851478df37ea019179d7411",
+      "axioms": {
+        "SixDense.score_sum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixDense.wide_cut": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 5.853,
+      "warnings": 0
+    },
+    "RootsJump": {
+      "source": "7f1c3b2a8695152ba7917b51b906f9c538a9d8531fb5ae83da13f46b48795653",
+      "axioms": {
+        "SixDense.ccover8": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 135.755,
+      "warnings": 0
+    },
+    "RootsPack": {
+      "source": "94ae87e73327bde714368670563fa63db4fde7af24d13ae375adef907492d59b",
+      "axioms": {
+        "SixDense.double_sum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 9.329,
+      "warnings": 0
+    },
+    "FlagFourteen": {
+      "source": "9f8759a22c5154f0f3fdf911555b1590d9eb95e60b6cf980d56be8de73f589e0",
+      "axioms": {
+        "Six89.conclude": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 7.033,
+      "warnings": 0
+    },
+    "C90Data": {
+      "source": "20a06f7f2cac4ed96db594d6689e624be80d1cecd3acca6d8eeb6462b2eebbfb",
+      "axioms": {
+        "Six89.Low90.hbound": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Six89.Low90.hk0": [
+          "propext"
+        ],
+        "Six89.Low90.hg0": [
+          "propext"
+        ],
+        "Six89.Low90.hd0": [
+          "propext"
+        ],
+        "Six89.Low90.he0": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Six89.Low90.ho0": [
+          "propext"
+        ],
+        "Six89.Low90.hf0": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Six89.Low90.hk1": [
+          "propext"
+        ],
+        "Six89.Low90.hg1": [
+          "propext"
+        ],
+        "Six89.Low90.hd1": [
+          "propext"
+        ],
+        "Six89.Low90.he1": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Six89.Low90.ho1": [
+          "propext"
+        ],
+        "Six89.Low90.hf1": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Six89.Low90.hk2": [
+          "propext"
+        ],
+        "Six89.Low90.hg2": [
+          "propext"
+        ],
+        "Six89.Low90.hd2": [
+          "propext"
+        ],
+        "Six89.Low90.he2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Six89.Low90.ho2": [
+          "propext"
+        ],
+        "Six89.Low90.hf2": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Six89.Low90.hk3": [
+          "propext"
+        ],
+        "Six89.Low90.hg3": [
+          "propext"
+        ],
+        "Six89.Low90.hd3": [
+          "propext"
+        ],
+        "Six89.Low90.he3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Six89.Low90.ho3": [
+          "propext"
+        ],
+        "Six89.Low90.hf3": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Six89.Low90.hk4": [
+          "propext"
+        ],
+        "Six89.Low90.hg4": [
+          "propext"
+        ],
+        "Six89.Low90.hd4": [
+          "propext"
+        ],
+        "Six89.Low90.he4": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Six89.Low90.ho4": [
+          "propext"
+        ],
+        "Six89.Low90.hf4": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Six89.Low90.hk5": [
+          "propext"
+        ],
+        "Six89.Low90.hg5": [
+          "propext"
+        ],
+        "Six89.Low90.hd5": [
+          "propext"
+        ],
+        "Six89.Low90.he5": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Six89.Low90.ho5": [
+          "propext"
+        ],
+        "Six89.Low90.hf5": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Six89.Low90.hk6": [
+          "propext"
+        ],
+        "Six89.Low90.hg6": [
+          "propext"
+        ],
+        "Six89.Low90.hd6": [
+          "propext"
+        ],
+        "Six89.Low90.he6": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Six89.Low90.ho6": [
+          "propext"
+        ],
+        "Six89.Low90.hf6": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 266.816,
+      "warnings": 0
+    },
+    "C90Cuts": {
+      "source": "bf0257051274bf478996335f9a66e4e65671667098bb5c1449523570420151d1",
+      "axioms": {
+        "Six89.Low90.h0": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Six89.Low90.h1": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Six89.Low90.h2": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Six89.Low90.h3": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Six89.Low90.h4": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Six89.Low90.h5": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Six89.Low90.h6": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 67.078,
+      "warnings": 0
+    },
+    "C90Batch0": {
+      "source": "911f607789822e197a7fb89d9ecd6b4c4411c69e650eaf32576a866ef5cace92",
+      "axioms": {
+        "Six89.Low90.b0_0": [
+          "propext"
+        ],
+        "Six89.Low90.b0_1": [
+          "propext"
+        ],
+        "Six89.Low90.b0_2": [
+          "propext"
+        ],
+        "Six89.Low90.b0_3": [
+          "propext"
+        ],
+        "Six89.Low90.b0_4": [
+          "propext"
+        ],
+        "Six89.Low90.b0_5": [
+          "propext"
+        ],
+        "Six89.Low90.b0_6": [
+          "propext"
+        ],
+        "Six89.Low90.b0_7": [
+          "propext"
+        ],
+        "Six89.Low90.b0_8": [
+          "propext"
+        ]
+      },
+      "seconds": 78.363,
+      "warnings": 0
+    },
+    "C90Batch1": {
+      "source": "8f106dc0a2441215c44e2df835ad3310fb5607621b72de7f614b30f99da7dcd8",
+      "axioms": {
+        "Six89.Low90.b0_9": [
+          "propext"
+        ],
+        "Six89.Low90.b0_10": [
+          "propext"
+        ],
+        "Six89.Low90.b0_11": [
+          "propext"
+        ],
+        "Six89.Low90.b0_12": [
+          "propext"
+        ],
+        "Six89.Low90.b0_13": [
+          "propext"
+        ],
+        "Six89.Low90.b1_0": [
+          "propext"
+        ],
+        "Six89.Low90.b1_1": [
+          "propext"
+        ],
+        "Six89.Low90.b1_2": [
+          "propext"
+        ],
+        "Six89.Low90.b1_3": [
+          "propext"
+        ]
+      },
+      "seconds": 79.536,
+      "warnings": 0
+    },
+    "C90Batch2": {
+      "source": "b64db53e40301f4423448aef6133cca4db821aa9c41be55c9fc07ce3ffe002ef",
+      "axioms": {
+        "Six89.Low90.b1_4": [
+          "propext"
+        ],
+        "Six89.Low90.b1_5": [
+          "propext"
+        ],
+        "Six89.Low90.b1_6": [
+          "propext"
+        ],
+        "Six89.Low90.b1_7": [
+          "propext"
+        ],
+        "Six89.Low90.b2_0": [
+          "propext"
+        ],
+        "Six89.Low90.b2_1": [
+          "propext"
+        ],
+        "Six89.Low90.b2_2": [
+          "propext"
+        ],
+        "Six89.Low90.b2_3": [
+          "propext"
+        ],
+        "Six89.Low90.b2_4": [
+          "propext"
+        ]
+      },
+      "seconds": 83.657,
+      "warnings": 0
+    },
+    "C90Batch3": {
+      "source": "80e533a553b7dc27783b0928e54a0702b522442cf8b6ef44314b209e9ec4768b",
+      "axioms": {
+        "Six89.Low90.b2_5": [
+          "propext"
+        ],
+        "Six89.Low90.b2_6": [
+          "propext"
+        ],
+        "Six89.Low90.b2_7": [
+          "propext"
+        ],
+        "Six89.Low90.b3_0": [
+          "propext"
+        ],
+        "Six89.Low90.b3_1": [
+          "propext"
+        ],
+        "Six89.Low90.b3_2": [
+          "propext"
+        ],
+        "Six89.Low90.b3_3": [
+          "propext"
+        ],
+        "Six89.Low90.b3_4": [
+          "propext"
+        ],
+        "Six89.Low90.b3_5": [
+          "propext"
+        ]
+      },
+      "seconds": 79.403,
+      "warnings": 0
+    },
+    "C90Batch4": {
+      "source": "4d72de6d8da3401922e4eee7f1728dfd3ee68e07e633f1a994a28caffc937096",
+      "axioms": {
+        "Six89.Low90.b4_0": [
+          "propext"
+        ],
+        "Six89.Low90.b4_1": [
+          "propext"
+        ],
+        "Six89.Low90.b4_2": [
+          "propext"
+        ],
+        "Six89.Low90.b4_3": [
+          "propext"
+        ],
+        "Six89.Low90.b5_0": [
+          "propext"
+        ],
+        "Six89.Low90.b5_1": [
+          "propext"
+        ],
+        "Six89.Low90.b5_2": [
+          "propext"
+        ],
+        "Six89.Low90.b5_3": [
+          "propext"
+        ],
+        "Six89.Low90.b6_0": [
+          "propext"
+        ]
+      },
+      "seconds": 82.165,
+      "warnings": 0
+    },
+    "C90Batch5": {
+      "source": "62421fe97d05bb03eae758587c94edeb2f773bf60453eac79c38307796d84402",
+      "axioms": {
+        "Six89.Low90.b6_1": [
+          "propext"
+        ]
+      },
+      "seconds": 9.211,
+      "warnings": 0
+    },
+    "C90Proof": {
+      "source": "34332edabb67259545f6bac2029236f22325ece81d78c69636a33b31e60dc373",
+      "axioms": {
+        "Six89.sparse_six90": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.121,
+      "warnings": 0
+    },
+    "RootTheory": {
+      "source": "1853f1b79ad41f33d85c6278109080a398256c146ae04e3c52271ebb4b8ad6b4",
+      "axioms": {
+        "SixRoots.cert_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.637,
+      "warnings": 0
+    },
+    "Bridge": {
+      "source": "21703c1dd9a663f3fbebc2ce28fe898401d4628e0fa9ab76d639503d2fd9cfe0",
+      "axioms": {
+        "SixRoots.through90": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Greedy.Pair.sizeE": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Project.losses": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.507,
+      "warnings": 1
+    },
+    "Optimum": {
+      "source": "f0cc99d38e9438d32a50b84d0613e3499596d2ee75e94186eea61a67ac3be1df",
+      "axioms": {
+        "SixRoots.Pivot.Frame.ind": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.nodup": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.cross": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.move": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.stable": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.price": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.shift": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.464,
+      "warnings": 0
+    },
+    "Correction": {
+      "source": "41ecfab685df964c4e058761c75d1a22c81d2b56e8219cea9572b67cb8fe7242",
+      "axioms": {
+        "SixRoots.Pivot.Frame.long": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.seven": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.fixX": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.fixY": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.limit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.missed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.406,
+      "warnings": 2
+    },
+    "Twostar": {
+      "source": "0015fa527edd309f92b1a31b30aa42837e392d235625022b05e843ebb72bb925",
+      "axioms": {
+        "SixRoots.Pivot.Frame.pair": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.adjacent": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.star": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.pivot": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.localBound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.379,
+      "warnings": 0
+    },
+    "Shift": {
+      "source": "5f6a1b4d932381f5daae53fc65f1736ecaf9b4ab6ad48e82fd62ad4d67748d73",
+      "axioms": {
+        "SixRoots.Pivot.Frame.delta": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.missCost": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.cover": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.outside": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.cap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.room": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.275,
+      "warnings": 0
+    },
+    "Limits": {
+      "source": "929ad351334643dbfa79a3dc160d137592a52744773dc38ed8d20e1c4e583473",
+      "axioms": {
+        "SixRoots.Pivot.Case.turn": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.swap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.smallProduct": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.ct": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.five": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.four": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.eleven": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.729,
+      "warnings": 0
+    },
+    "Balance": {
+      "source": "0552a1cc1c6c2e1c216b8798148ce4da2b6e5f6371b96640c000d32d000d9345",
+      "axioms": {
+        "SixRoots.Pivot.Case.not11": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.balanced": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.strict": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.417,
+      "warnings": 2
+    },
+    "Book": {
+      "source": "4fd3b24d1b417b804cd6d68abf113ce30888e5c620cca4d28b34f09cd319a127",
+      "axioms": {
+        "SixRoots.Pivot.pieces": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.insideFree": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.outsideFree": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.boundary": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.largeReady": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.362,
+      "warnings": 0
+    },
+    "Pool": {
+      "source": "02e572ab98ed4193f3dff772c9af3b04010d193094bcf5f09a625afc9f216781",
+      "axioms": {
+        "SixRoots.Pivot.Frame.unionBound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.diff_d": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.pool": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.249,
+      "warnings": 0
+    },
+    "Forest": {
+      "source": "70e4a8e44bc563f41ebc8d4f1e99b5e1cb4aabe6e964a4bdff6a678d23f220ec",
+      "axioms": {
+        "SixRoots.Pivot.Frame.capacity": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.shallow": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.noSeven": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.forest": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.four_false": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.741,
+      "warnings": 0
+    },
+    "EdgePair": {
+      "source": "52f714a630e851696debc777b0fb7138d046a6f1290a7918abac7733d91705f1",
+      "axioms": {
+        "SixRoots.Pivot.edge_fill": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.edge_read": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.edge_budget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.edge_three": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.edge_has": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.104,
+      "warnings": 0
+    },
+    "Compress21": {
+      "source": "5fdd0f9ef9a0f70293690aab00a68dacc438fdc9fb44838099aadc8b78e304e6",
+      "axioms": {
+        "SixRoots.Pivot.hard_of_bad": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.split_best": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.extractCase": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.bounded21": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.budget21": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.148,
+      "warnings": 0
+    },
+    "SpecClosure": {
+      "source": "28553fc88c52513f8450c51ffb37dc8811ad7064a8250b4c4606ea1f4eefe0ac",
+      "axioms": {},
+      "seconds": 1.883,
+      "warnings": 0
+    },
+    "HighLawrence": {
+      "source": "93dca9c5b25fbf234c7804eaa1cab8614bbdf991ab9d8764fa7ba51807cfac39",
+      "axioms": {
+        "Split11.exactCost": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.twelveBound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.variance": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.scoreHit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.crossing": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.atSingle": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.squareSum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.independentCut": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 5.358,
+      "warnings": 1
+    },
+    "HighPaint": {
+      "source": "59a082c0a45314386221c6a8055fb822b539d6fb53f406de0c16450e8c4aa77f",
+      "axioms": {
+        "Split11.assignCost": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.failAmount": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.failConst": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.failExterior": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.352,
+      "warnings": 1
+    },
+    "HighChoice": {
+      "source": "f7ce9ca6f7230641e9940a0e981923d969dfcfe70c0a49ab6271bb438cb03bc4",
+      "axioms": {
+        "Split11.fourTop": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.selection": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.flipsSum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.amountKeep": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 4.913,
+      "warnings": 0
+    },
+    "HighPalette": {
+      "source": "bc1f5d7f8b4534df80092798195dfa0ec4acfea5834fdbb866efefa2491a3fa8",
+      "axioms": {
+        "Split11.cannotFlip": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.extraSize": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.offBase": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.byExtras": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.byExceptions": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.failPalette": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.626,
+      "warnings": 0
+    },
+    "HighBounds": {
+      "source": "29e36940ec3e50baf07a2f33bda957dd36ba5bc778bc3d0604185739c837765d",
+      "axioms": {
+        "Split11.adjustedForm": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.adjustedZero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.capScalar": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.adjustedCap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.capTwelve": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.capThirteen": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.exactLow": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.chargeFive": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 3.295,
+      "warnings": 0
+    },
+    "HighConclusion": {
+      "source": "9d93288141304e10dfce910db9eff9ea8bd9b3ea8050d7f0383d4c5e10a5a21e",
+      "axioms": {
+        "Split11.squareId": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.manyExterior": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.paletteAverage": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Split11.highSix": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.high_has": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.783,
+      "warnings": 0
+    },
+    "TwentyOne": {
+      "source": "1f967f28d22cd0d7a2a275e2d4fb0ff45fdf7e9ef374dbc0f20dde56cf2957b7",
+      "axioms": {
+        "SixRoots.Pivot.lowDegree": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.through21": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.compress21": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 1.839,
+      "warnings": 0
+    },
+    "EdgeBounds": {
+      "source": "c9f6aa6700189a9379c6185b411fb32b05aa04d9df6e954a9d241404b9246fec",
+      "axioms": {
+        "SixRoots.Pivot.Case.eleven3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.six3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.sixNeighbor3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.five3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.most3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.ready3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 3.284,
+      "warnings": 0
+    },
+    "EdgeBalance": {
+      "source": "59c17dead4127b624a3c785ffe41a28d056f5a79a0728af441c0684b22f8d2b8",
+      "axioms": {
+        "SixRoots.Pivot.Case.zeros3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.bulk3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.not11three": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.balanced3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.tight3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.strict3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.zero_adj3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 1.989,
+      "warnings": 0
+    },
+    "EdgeStar": {
+      "source": "af02fe9ef902a6a31d642bdbffa8a4cbb0fb29373c89835514e2a3b3b094ac66",
+      "axioms": {
+        "SixRoots.Pivot.Case.ct3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.equalStar3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.highCap3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.toSeven3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.lowPair3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.552,
+      "warnings": 0
+    },
+    "EdgeDense": {
+      "source": "ba95c4fcffd2711c1be680b08f463f348fb9b4f6e71f98e691ebd49531329152",
+      "axioms": {
+        "SixRoots.Pivot.Case.unreadyMany3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.noPureSeven3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.554,
+      "warnings": 0
+    },
+    "EdgeLight": {
+      "source": "db81de35fd0522b970736b69f5612d3d89891de2ae47731b187b23cc530c62b1",
+      "axioms": {
+        "SixRoots.Pivot.Case.activeSeven3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.lightCap3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.surplus3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.edge_pair_inc": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.lightPair": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.plusPair3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.484,
+      "warnings": 0
+    },
+    "EdgeCenters": {
+      "source": "ef10e46aeaae96af02ce27f0783784a0faed348449ea570f498df76970f100c8",
+      "axioms": {
+        "SixRoots.Pivot.Case.neighborSix3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.sixSmall3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.center3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.unready3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.594,
+      "warnings": 0
+    },
+    "Ready22": {
+      "source": "3cea8a55d1e5c8c590bafefed9834a6e0156533bcdf625efe0f17ebc6deb07a6",
+      "axioms": {
+        "SixRoots.Pivot.Case.sevenWeak": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.cheapLeaf": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.noTwo": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.ready_three_false": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.917,
+      "warnings": 0
+    },
+    "TwentyTwo": {
+      "source": "bcc85267e6248f7423fe81dc852c5311041dc50dcf8326b001e5d99053388449",
+      "axioms": {
+        "SixRoots.Pivot.Case.three_false": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.through22": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.compress22": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 1.993,
+      "warnings": 0
+    },
+    "Anchor": {
+      "source": "16ec1cb563150b14e15ec077ddbf479c0348ec3f47c9f2459935be4016156989",
+      "axioms": {
+        "SixRoots.Pivot.fill_half": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.anchor_budget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.anchor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.549,
+      "warnings": 0
+    },
+    "EdgeFirst": {
+      "source": "0448e79f268577c0af3b2d4e6e65f1bcce668f5c68a33e05260f0fe4859796b4",
+      "axioms": {
+        "SixRoots.Pivot.Frame.neighborhood": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.eleven2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.raised2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.six2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.sixNeighbor2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.sixLow2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 3.145,
+      "warnings": 0
+    },
+    "EdgeFive": {
+      "source": "58e9f1f3be39bc7947d566ba891ce12efebe5f8bae2abcb9294469ba093c442e",
+      "axioms": {
+        "SixRoots.Pivot.Frame.missBudget": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.missSeven2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.five2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.7,
+      "warnings": 0
+    },
+    "EdgeCluster": {
+      "source": "1d793731252fc94768efdd0d43b4ee53551a798d77a2bbcc626d06badd33f931",
+      "axioms": {
+        "SixRoots.Pivot.Case.fiveReserve": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.fiveCommon": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.oddShape": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.oddFollow": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.oddTwo": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.oddThree": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.754,
+      "warnings": 0
+    },
+    "EdgeSquare": {
+      "source": "13418a2c302b0e79c3cd655d2e60579dcd4155f56a75a93f39efced35f1fda03",
+      "axioms": {
+        "SixRoots.Pivot.self_row": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.oddRepeat": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.oddSquare": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.squareLower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.squareSide": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.332,
+      "warnings": 0
+    },
+    "EdgeOrdinary": {
+      "source": "e7f7c6d476efb8a7a3621cc1ab03c03aae000b4490d1e9a21153c7053860fd9c",
+      "axioms": {
+        "SixRoots.Pivot.Case.oddHas2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.ordinary2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 1.961,
+      "warnings": 0
+    },
+    "Span": {
+      "source": "0db4fbbda4affa4b74cd5dcb029b6ddc6e4d5227fa6f8d09b6773b7dc32178c4",
+      "axioms": {
+        "SixRoots.Pivot.Frame.span": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.eightCap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 1.554,
+      "warnings": 0
+    },
+    "Pure23": {
+      "source": "1ffee137b8da3bd72dbe44146149eb3b51db101d91f47a4998377abf51853408",
+      "axioms": {
+        "SixRoots.Pivot.Case.fewPure": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.usedFree": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.346,
+      "warnings": 0
+    },
+    "Ordinary23": {
+      "source": "870419392e3ba810a97be6aaac6a1131f39c75015f0dbc3846925f5a358d2e36",
+      "axioms": {
+        "SixRoots.Pivot.Case.ordinaryImpossible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.507,
+      "warnings": 0
+    },
+    "Balance23": {
+      "source": "5b7ef889853149b8c1af30866a8b8779efbc3af56efdd2640626f2b8274fc6ae",
+      "axioms": {
+        "SixRoots.Pivot.Case.balanced2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.tight2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.strict2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.ct2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.seven2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.134,
+      "warnings": 0
+    },
+    "JointSpan": {
+      "source": "84855ee330d719054dca0b3485bfb984abab5687c0c9140b302606589639da3f",
+      "axioms": {
+        "SixRoots.Pivot.commonRow": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.commonTotal": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.jointSum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.132,
+      "warnings": 1
+    },
+    "PairSupport": {
+      "source": "93b27f1d51406a2daf169bff732f857cbcb838dec62bc6f55e45bcc30ca145a1",
+      "axioms": {
+        "SixRoots.Pivot.Case.support": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.support2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.support0": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.support20": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.365,
+      "warnings": 0
+    },
+    "CapTrial": {
+      "source": "7b8646d97ef052e39eac504d6ff1dd172a988742fce4e7b639a93d9514feb488",
+      "axioms": {
+        "SixRoots.Pivot.Base.rise": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Base.six": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Base.safe": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Base.unionLow": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Base.double": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.272,
+      "warnings": 0
+    },
+    "TriPivot": {
+      "source": "bc4e54202b99d20192bcbcdb217a4d2a0ef20c6a8756aede1757d5595e871b5f",
+      "axioms": {
+        "SixRoots.Pivot.three": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Base.triple": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.562,
+      "warnings": 0
+    },
+    "ThinEdges": {
+      "source": "4931f71291b495b7e63fdbbd0d1c775b57514a382901bfc550d69352b76f7459",
+      "axioms": {
+        "SixRoots.Pivot.Frame.mantel": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.split_inc": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.thin": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.736,
+      "warnings": 0
+    },
+    "LowRows": {
+      "source": "370152d4291b0f3ca55d6fa084f190eb786cce368a7175b541ec9bc8007869e7",
+      "axioms": {
+        "SixRoots.Pivot.Base.outCap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Base.coreCap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Base.matching": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Base.thinCore": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.189,
+      "warnings": 0
+    },
+    "EdgeRich": {
+      "source": "8d60d776164afabe2da5a9b9b605ed195532f4ee929e496557959dbe19ef4712",
+      "axioms": {
+        "SixRoots.Pivot.inc_cover": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.starPlane": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Frame.plane": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.lastPlane": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.richAnchor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.396,
+      "warnings": 0
+    },
+    "EdgeSixCap": {
+      "source": "d170bb6bc9ea04a115c97f8743d8298da63798b771c00824b19ac1d6af5957b9",
+      "axioms": {
+        "SixRoots.Pivot.sum_extra": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.richEnd": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.noPureSeven2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.activeSeven2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.lightSix2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.722,
+      "warnings": 0
+    },
+    "CapSum": {
+      "source": "eb5145823051d5ee05df72dbd24584b71e1d0a280713fee226495acb52d26873",
+      "axioms": {
+        "SixRoots.Pivot.Base.inner": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Base.outer": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Base.squeeze": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Base.impossible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.447,
+      "warnings": 0
+    },
+    "EdgeCaps": {
+      "source": "6ab6cf27066089c0d8ea4c4ca5c9a6d0e209c87233d9a4677add4b53d3b349a0",
+      "axioms": {
+        "SixRoots.Pivot.Case.unreadyMany2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 1.978,
+      "warnings": 0
+    },
+    "EdgeSites": {
+      "source": "a541a89a2044d866254816c80219d9f125baf67a5c461fb54c75fd1b8354042d",
+      "axioms": {
+        "SixRoots.Pivot.LightCut.sub": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.LightCut.touch": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.LightCut.surplus": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.LightCut.control": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.LightCut.three": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.LightCut.low": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.LightCut.pays": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.LightCut.two": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.858,
+      "warnings": 0
+    },
+    "EdgeLinks": {
+      "source": "8944d8ee17fed924bc877559af8fd3d914be9191124b37d0f0155dacb9f9eab9",
+      "axioms": {
+        "SixRoots.Pivot.LightCut.noFree": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.LightCut.pairTax": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.link_sum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.LightCut.links": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.588,
+      "warnings": 0
+    },
+    "TopCore": {
+      "source": "e65bed312290c606ffd70f2ed5e518b97ab6cd14943464ced13946b120cda960",
+      "axioms": {
+        "SixRoots.Pivot.Case.zoneClosed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.zoneExterior": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.closedIncidence": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.topDegree": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.zoneShort": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.pairIncident": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.221,
+      "warnings": 0
+    },
+    "TopThree": {
+      "source": "ec6c40ece960bc9542ce0c688dba7e44477f167b275ab06abf09a45bb8b37908",
+      "axioms": {
+        "SixRoots.Pivot.closedRow": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.smallZone": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.noTriple2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 4.41,
+      "warnings": 0
+    },
+    "EdgeEnd": {
+      "source": "c65891a32db0466b7833ac0f6c92665116a29fe0ad6ff123dade9b33d69a7c52",
+      "axioms": {
+        "SixRoots.Pivot.countMarks": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.LightCut.noLinked": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.LightCut.paid": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.LightCut.noTwo": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.LightCut.impossible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.light2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.Case.unready2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 3.019,
+      "warnings": 0
+    },
+    "TwentyThree": {
+      "source": "c701c8621e6fde5c67e6c9b0d1c0a683427cfca2981c2d53e25e88e5e627dbfa",
+      "axioms": {
+        "SixRoots.Pivot.Case.two_false": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.through23": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Pivot.compress23": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.017,
+      "warnings": 0
+    },
+    "USampleBasis": {
+      "source": "94d68551e1fda8ef04f106fea56be0c809f2a709b35e046c62e8539019aadda7",
+      "axioms": {},
+      "seconds": 6.724,
+      "warnings": 0
+    },
+    "UCovers9": {
+      "source": "1180f1bd4f1490676113014914335454d5b3966aa7be58086252c3507cffb892",
+      "axioms": {},
+      "seconds": 72.501,
+      "warnings": 0
+    },
+    "UGrams": {
+      "source": "2bb88cd5a0e5bb8f15b2c7eccd8b8784fa21962e439405e39900c199c1684436",
+      "axioms": {},
+      "seconds": 33.839,
+      "warnings": 0
+    },
+    "RoundedSample": {
+      "source": "90e325a3d01d0e93bea5a58c1fbff0a12a3507eb5676f88b4cc3efc97bcb9eeb",
+      "axioms": {
+        "U9.Eval.nondiag_sum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.rounded_sum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.rounded_nonneg": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.rounded_pair": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.rounded_bits": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.635,
+      "warnings": 0
+    },
+    "MaskPenalty": {
+      "source": "8a19dd7a15f0dd3cd17cbb7f52349b8dba2968c2a7d83d81a6b31032587a5b8d",
+      "axioms": {
+        "SixRoots.Mask.reflect": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Mask.hit_twice": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Mask.penalized_symm": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Mask.penalized_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Mask.actual": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Mask.on_samples": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.Mask.universal_penalty": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.324,
+      "warnings": 0
+    },
+    "UDef": {
+      "source": "e4bc41b4d320a4edcd65cad94933a4181d83d7d56b3caabd3d345ce269697d4b",
+      "axioms": {},
+      "seconds": 1.928,
+      "warnings": 0
+    },
+    "UOps": {
+      "source": "42bf0a8ba0feb0f40ff15693cf6cd7e43ae070b1d7a3306c6a12c469ac100799",
+      "axioms": {
+        "U9.Eval.cGain_poly": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.proj_move": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.matchRow_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 7.049,
+      "warnings": 0
+    },
+    "UData": {
+      "source": "b6129be2e894c941fbb9ca898f210e775bdfe00f00f66b0cf383cbd0b2d5ae3b",
+      "axioms": {},
+      "seconds": 3.86,
+      "warnings": 0
+    },
+    "UValid": {
+      "source": "528ae02301afde788a01cd53cab73a5ce9cc895d1df5ae3a222ee98a2e4cdce0",
+      "axioms": {
+        "U9.Eval.packetAll": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 89.358,
+      "warnings": 0
+    },
+    "USym": {
+      "source": "6c50bfeca22428d14f682f9213e6c191db1c192eac459380be0c240b06117849",
+      "axioms": {
+        "U9.Eval.cNet_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.rules_valid": [
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.packet_perm": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.293,
+      "warnings": 3
+    },
+    "UColor": {
+      "source": "9e9d5754535777aa1bbb3b7d88a7cb311828e2500b14ab481137931059f34e00",
+      "axioms": {
+        "U9.Eval.same_kept": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.omitted_word": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.cut_inside": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.cut_attach": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.cut_outer": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.color_nonneg": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.color_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 3.896,
+      "warnings": 2
+    },
+    "UPay": {
+      "source": "37c1b7965df995b3140e41383f7735e5b9c3f8982513e5958faa23af29e27363",
+      "axioms": {
+        "U9.Eval.rule_nonneg": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.rule_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.pkt_nonneg": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.pkt_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.166,
+      "warnings": 0
+    },
+    "ULift": {
+      "source": "eb9fda86e35911d578ff3ea4e23104cbf4f906aa2004d80763d1c6cdb075dfa7",
+      "axioms": {
+        "U9.Eval.cut_sum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.cut_lift": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 3.127,
+      "warnings": 0
+    },
+    "URules": {
+      "source": "729d960d52d45e5d98a58526cfcb5367a0ed8e8a4a425870388f134373ba3435",
+      "axioms": {
+        "U9.Eval.fastCut_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.bulk_correct": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.localCheck_sound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.contradiction9": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 8.804,
+      "warnings": 0
+    },
+    "UMargin": {
+      "source": "5c9a158ea6d611a85baf76455c2abfd73b0eddc7dcb838bba4ba2efd4cb6a763",
+      "axioms": {
+        "Whole.ordinary_of_strong": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 1.906,
+      "warnings": 0
+    },
+    "UBlock0": {
+      "source": "0f710906f0b1cd509fd582c9432e3ff33433223cb8bb258aa5e5fc0b1a601f81",
+      "axioms": {
+        "Whole.batch0": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch14": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch29": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch44": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch59": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch73": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch88": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch103": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 246.547,
+      "warnings": 0
+    },
+    "UBlock1": {
+      "source": "6abf004142afa87234d5a489e51d5afeec8bd360c6e968dd3405979ccd0d0e8a",
+      "axioms": {
+        "Whole.batch118": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch132": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch147": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch162": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch177": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch192": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch207": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch222": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 200.382,
+      "warnings": 0
+    },
+    "UBlock2": {
+      "source": "09d45761b4380cdc06a8c1f1fe1a9c034ce3f6bc0f46949f6810f6f09e01c136",
+      "axioms": {
+        "Whole.batch237": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch251": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch266": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch281": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch296": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch310": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch325": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch340": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 186.859,
+      "warnings": 0
+    },
+    "UBlock3": {
+      "source": "40515eda4bf49131cd56d23ff4609eda83b38f3d566865a69ec0e089439076e4",
+      "axioms": {
+        "Whole.batch355": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch369": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch384": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch399": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch414": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch429": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch444": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch459": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 187.582,
+      "warnings": 0
+    },
+    "UBlock4": {
+      "source": "cfdf89565850115f95e15695b3b7d374cc6ab5536d94c8af3f12eed0b77c431a",
+      "axioms": {
+        "Whole.batch474": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch488": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch503": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch518": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch533": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch547": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch562": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch577": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 179.42,
+      "warnings": 0
+    },
+    "UBlock5": {
+      "source": "57de36e681bf66522982b5926d7b5dc9ca6c48af0ae445c7578a9fd497e7ec16",
+      "axioms": {
+        "Whole.batch592": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch606": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch621": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch636": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch651": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch666": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch681": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch696": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 194.457,
+      "warnings": 0
+    },
+    "UBlock6": {
+      "source": "0de46a4a9917c2f07dcb51adcabc8177aff367b5728334af7f1ee47a38934eb6",
+      "axioms": {
+        "Whole.batch711": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch725": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch740": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch755": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch770": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch784": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch799": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch814": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 226.856,
+      "warnings": 0
+    },
+    "UBlock7": {
+      "source": "9f3b04cf35b0c9b7e53df0b9e34aede1a038a8028b88d3670514a2a374824f3d",
+      "axioms": {
+        "Whole.batch829": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch843": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch858": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch873": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch888": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch903": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch918": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch933": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 179.877,
+      "warnings": 0
+    },
+    "UBlock8": {
+      "source": "ab7867d38f647746ca9f9e1808ad0b595182c9971a9d2659d0b9fc1cac90e954",
+      "axioms": {
+        "Whole.batch948": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch962": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch977": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch992": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1007": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1021": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1036": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1051": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 175.007,
+      "warnings": 0
+    },
+    "UBlock9": {
+      "source": "21cc0ea75e2f12856ace6332d462e20da67efff56f9494d6d2babfbecdaeb34b",
+      "axioms": {
+        "Whole.batch1066": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1080": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1095": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1110": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1125": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1140": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1155": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1170": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 174.407,
+      "warnings": 0
+    },
+    "UBlock10": {
+      "source": "adbdd65bf85b6fe3e5e4ff56ff7d614b7f1338ea41eb73e74a49bb89c3751f48",
+      "axioms": {
+        "Whole.batch1185": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1199": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1214": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1229": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1244": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1258": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1273": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1288": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 186.544,
+      "warnings": 0
+    },
+    "UBlock11": {
+      "source": "824a0e87c361c36f6da4c1a69d187e773024dbf7c5e9ad9847d002d31413a5cb",
+      "axioms": {
+        "Whole.batch1303": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1317": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1332": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1347": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1362": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1377": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1392": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1407": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 175.068,
+      "warnings": 0
+    },
+    "UBlock12": {
+      "source": "fdb70557e1fcd9a96bdeb023ccf57a4d19a0fb4e2dd8931075259e3b3f9f3dbb",
+      "axioms": {
+        "Whole.batch1422": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1436": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1451": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1466": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1481": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1495": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1510": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1525": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 168.148,
+      "warnings": 0
+    },
+    "UBlock13": {
+      "source": "49283422191ceabc18b8955d20cc812f077c5fe8221a4c3b13f1996ddf189462",
+      "axioms": {
+        "Whole.batch1540": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1554": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1569": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1584": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1599": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1614": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1629": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1644": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 196.856,
+      "warnings": 0
+    },
+    "UBlock14": {
+      "source": "15a367122b03836beb7b65983f1c534ae633ea521eeedd9f03720711d2d30d00",
+      "axioms": {
+        "Whole.batch1659": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1673": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1688": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1703": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1718": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1733": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1748": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1763": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 179.042,
+      "warnings": 0
+    },
+    "UBlock15": {
+      "source": "54d170cdd19578235c7475964d3b067433190fd658410a7195a4d02434c89bf9",
+      "axioms": {
+        "Whole.batch1778": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1792": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1807": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1822": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1837": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1852": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1867": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Whole.batch1882": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 242.811,
+      "warnings": 0
+    },
+    "Universal": {
+      "source": "c2c06cdaa89d993aa1d61b71f6a72566dcfb1fda744771fef9297627fcd6d06f",
+      "axioms": {
+        "Whole.strict_table": [
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.all_graphs": [
+          "Quot.sound",
+          "propext"
+        ],
+        "SixRoots.universal_six": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 5.928,
+      "warnings": 0
+    },
+    "GuardAll": {
+      "source": "505eb1acf563170cd85376b4746f80f26e56c4dd43ed14cf0113c11502ea5561",
+      "axioms": {
+        "SixRoots.universal_six": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Local.cov9": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.gram_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.vectorsOK": [
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.gramScore_nonneg": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.balance3_eq": [
+          "propext"
+        ],
+        "U9.Eval.balance5_eq": [
+          "propext"
+        ],
+        "U9.Eval.sw3OK": [
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.sw5OK": [
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.square_lift3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.square_lift5": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.score3_total": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.score5_total": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.localCheck_sound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "U9.Eval.contradiction9": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "seconds": 2.492,
+      "warnings": 0
+    }
+  }
+}

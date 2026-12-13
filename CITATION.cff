@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this release and acknowledge the source contributions in ATTRIBUTION.md."
+title: "Six references suffice for cuts in triangle-free graphs on 25 vertices"
+type: software
+authors:
+  - family-names: Lawrence
+    given-names: Jeremy
+    website: "https://github.com/JLawTOAO"
+version: "1.0.0"
+date-released: 2026-12-13
+repository-code: "https://github.com/JLawTOAO/erdos23-six-roots"
+url: "https://github.com/JLawTOAO/erdos23-six-roots/releases/tag/v1.0.0"
+license: Apache-2.0
+abstract: >-
+  Lean proof, paper and integer certificates for the existence of a coloring
+  of every triangle-free simple graph on 25 vertices with at most 25
+  monochromatic edges, determined outside six references by adjacency to them.
+keywords:
+  - triangle-free graphs
+  - bipartization
+  - Lean
+  - formal proof
+  - Erdős Problem 23

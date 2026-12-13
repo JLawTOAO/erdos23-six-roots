@@ -1,0 +1,213 @@
+local pool 4787, selected 4403
+begin RootsBase 138
+passed RootsBase 138 4182ms
+begin RootsScore 98
+passed RootsScore 236 187ms
+begin RootsJump 185
+passed RootsJump 421 124259ms
+begin RootsPack 97
+passed RootsPack 518 232ms
+begin FlagFourteen 122
+passed FlagFourteen 640 201ms
+begin C90Data 277
+passed C90Data 917 255884ms
+begin C90Cuts 14
+passed C90Cuts 931 60572ms
+begin C90Batch0 18
+passed C90Batch0 949 76192ms
+begin C90Batch1 18
+passed C90Batch1 967 76814ms
+begin C90Batch2 18
+passed C90Batch2 985 82168ms
+begin C90Batch3 18
+passed C90Batch3 1003 79052ms
+begin C90Batch4 18
+passed C90Batch4 1021 79509ms
+begin C90Batch5 2
+passed C90Batch5 1023 8045ms
+begin C90Proof 3
+passed C90Proof 1026 39ms
+begin RootTheory 24
+passed RootTheory 1050 46ms
+begin Bridge 23
+passed Bridge 1073 44ms
+begin Optimum 29
+passed Optimum 1102 72ms
+begin Correction 13
+passed Correction 1115 62ms
+begin Twostar 11
+passed Twostar 1126 82ms
+begin Shift 15
+passed Shift 1141 70ms
+begin Limits 45
+passed Limits 1186 237ms
+begin Balance 24
+passed Balance 1210 135ms
+begin Book 19
+passed Book 1229 125ms
+begin Pool 13
+passed Pool 1242 56ms
+begin Forest 26
+passed Forest 1268 296ms
+begin EdgePair 16
+passed EdgePair 1284 115ms
+begin Compress21 7
+passed Compress21 1291 35ms
+begin SpecClosure 4
+passed SpecClosure 1295 0ms
+begin HighLawrence 113
+passed HighLawrence 1408 573ms
+begin HighPaint 13
+passed HighPaint 1421 47ms
+begin HighChoice 22
+passed HighChoice 1443 115ms
+begin HighPalette 15
+passed HighPalette 1458 70ms
+begin HighBounds 27
+passed HighBounds 1485 436ms
+begin HighConclusion 19
+passed HighConclusion 1504 234ms
+begin TwentyOne 2
+passed TwentyOne 1506 1ms
+begin EdgeBounds 51
+passed EdgeBounds 1557 491ms
+begin EdgeBalance 21
+passed EdgeBalance 1578 140ms
+begin EdgeStar 30
+passed EdgeStar 1608 211ms
+begin EdgeDense 17
+passed EdgeDense 1625 242ms
+begin EdgeLight 24
+passed EdgeLight 1649 197ms
+begin EdgeCenters 23
+passed EdgeCenters 1672 225ms
+begin Ready22 27
+passed Ready22 1699 371ms
+begin TwentyTwo 7
+passed TwentyTwo 1706 32ms
+begin Anchor 10
+passed Anchor 1716 100ms
+begin EdgeFirst 30
+passed EdgeFirst 1746 304ms
+begin EdgeFive 23
+passed EdgeFive 1769 216ms
+begin EdgeCluster 33
+passed EdgeCluster 1802 208ms
+begin EdgeSquare 12
+passed EdgeSquare 1814 80ms
+begin EdgeOrdinary 6
+passed EdgeOrdinary 1820 56ms
+begin Span 9
+passed Span 1829 79ms
+begin Pure23 13
+passed Pure23 1842 128ms
+begin Ordinary23 20
+passed Ordinary23 1862 220ms
+begin Balance23 17
+passed Balance23 1879 92ms
+begin JointSpan 8
+passed JointSpan 1887 33ms
+begin PairSupport 15
+passed PairSupport 1902 141ms
+begin CapTrial 25
+passed CapTrial 1927 95ms
+begin TriPivot 9
+passed TriPivot 1936 40ms
+begin ThinEdges 17
+passed ThinEdges 1953 256ms
+begin LowRows 17
+passed LowRows 1970 83ms
+begin EdgeRich 15
+passed EdgeRich 1985 152ms
+begin EdgeSixCap 24
+passed EdgeSixCap 2009 287ms
+begin CapSum 13
+passed CapSum 2022 134ms
+begin EdgeCaps 18
+passed EdgeCaps 2040 213ms
+begin EdgeSites 36
+passed EdgeSites 2076 324ms
+begin EdgeLinks 26
+passed EdgeLinks 2102 218ms
+begin TopCore 15
+passed TopCore 2117 88ms
+begin TopThree 33
+passed TopThree 2150 1086ms
+begin EdgeEnd 33
+passed EdgeEnd 2183 292ms
+begin TwentyThree 8
+passed TwentyThree 2191 44ms
+begin USampleBasis 117
+passed USampleBasis 2308 883ms
+begin UCovers9 323
+passed UCovers9 2631 65618ms
+begin UGrams 251
+passed UGrams 2882 29661ms
+begin RoundedSample 12
+passed RoundedSample 2894 40ms
+begin MaskPenalty 19
+passed MaskPenalty 2913 54ms
+begin UDef 14
+passed UDef 2927 1ms
+begin UOps 20
+passed UOps 2947 4616ms
+begin UData 16
+passed UData 2963 1ms
+begin UValid 15
+passed UValid 2978 91088ms
+begin USym 13
+passed USym 2991 30ms
+begin UColor 48
+passed UColor 3039 242ms
+begin UPay 13
+passed UPay 3052 8ms
+begin ULift 56
+passed ULift 3108 174ms
+begin URules 135
+passed URules 3243 2456ms
+begin UMargin 5
+passed UMargin 3248 5ms
+begin UBlock0 72
+passed UBlock0 3320 240710ms
+begin UBlock1 72
+passed UBlock1 3392 201150ms
+begin UBlock2 72
+passed UBlock2 3464 191224ms
+begin UBlock3 72
+passed UBlock3 3536 193246ms
+begin UBlock4 72
+passed UBlock4 3608 183422ms
+begin UBlock5 72
+passed UBlock5 3680 199990ms
+begin UBlock6 72
+passed UBlock6 3752 240577ms
+begin UBlock7 72
+passed UBlock7 3824 184338ms
+begin UBlock8 72
+passed UBlock8 3896 181683ms
+begin UBlock9 72
+passed UBlock9 3968 180234ms
+begin UBlock10 72
+passed UBlock10 4040 194343ms
+begin UBlock11 72
+passed UBlock11 4112 179409ms
+begin UBlock12 72
+passed UBlock12 4184 171328ms
+begin UBlock13 72
+passed UBlock13 4256 203359ms
+begin UBlock14 72
+passed UBlock14 4328 181159ms
+begin UBlock15 72
+passed UBlock15 4400 245039ms
+begin Universal 3
+passed Universal 4403 24ms
+incompatible declaration rejected
+transitive names 14860
+axiom Quot.sound
+axiom Classical.choice
+axiom propext
+confirmed SixRoots.universal_six against SpecClosure.universal
+
+real	70m45.539s
+user	69m47.393s
+sys	0m47.586s
